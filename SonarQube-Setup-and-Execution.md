@@ -12,7 +12,9 @@ ulimit -n 65536
 ulimit -u 4096`
 
 
-# Now SonarQube needs Java 11, so set it as follows for dual Java Run on the machine and edit the file from the sonarquebe home folder ./conf/wrapper.conf
+## Now SonarQube needs Java 11, 
+
+so set it as follows for dual Java Run on the machine and edit the file from the sonarquebe home folder ./conf/wrapper.conf
 
 \#wrapper.java.command=java
  wrapper.java.command=C:\Program Files\Java\jdk-11.0.7\bin\java
